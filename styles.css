@@ -160,7 +160,7 @@ main{
 }
 
 
-aboutsec{
+.aboutsec{
     display: flex;
     gap: 20px;
 }
@@ -169,7 +169,9 @@ aboutsec{
         flex-direction: column;
     }
     main{
-        grid-template-columns: 1fr;
+        ul{
+            grid-template-columns: 1fr;
+        }
     }
 }
 /*
@@ -183,12 +185,16 @@ which fixed the issue. (i forgot to specify aboutsec with brackets)
         flex-direction: row;
     }
     main{
-        grid-template-columns: 1fr;
+        ul{
+            grid-template-columns: 1fr;
+        }
     }
 }
 @media all and (min-width: 1200px) {
     main{
-        grid-template-columns: 1fr 1fr;
+        ul{
+            grid-template-columns: 1fr 1fr;
+        }
     }
     .aboutsec{
         flex-direction: row;
